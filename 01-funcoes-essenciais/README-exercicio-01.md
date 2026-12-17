@@ -99,5 +99,10 @@ As funções desenvolvidas podem ser utilizadas em atividades como:
 Desenvolvimento de soluções em Excel capazes de automatizar cálculos, cruzar informações e gerar resultados consistentes para análises empresariais e financeiras.
 
 ## Observação
+Projeto desenvolvido com bases de dados para fins educacionais e demonstração de competências técnicas.
+
+Os materiais de respostas e validação utilizados durante o treinamento pessoal não fazem parte da publicação no GitHub.
+
+Projeto desenvolvido como parte da trilha Excel Advanced Data Analytics.
 
 
