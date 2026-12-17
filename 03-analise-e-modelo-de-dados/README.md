@@ -1,6 +1,6 @@
-# Módulo 03 — Análise e modelo de dados
 
-PROCX, filtros, tabelas dinâmicas, segmentações, campos calculados e modelo de dados.
+<img width="1597" height="772" alt="image" src="https://github.com/user-attachments/assets/e6abbd63-51ce-423d-a420-f53e000ab90e" />
+
 # Módulo 03 — Análise e Modelo de Dados
 
 ## Data Analysis & Data Modeling | Excel Analytics
